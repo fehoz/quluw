@@ -1,6 +1,6 @@
 # quluw
 
-This repository holds quluw, a dependency-free Python helper that makes null ratio on SQL statements predictable.
+With a default limit of 5465 findings, quluw runs null ratio checks on SQL statements and prints findings you can diff; it is plain Python with no dependencies.
 
 quluw: compact sql utility for null ratio (python)
 
